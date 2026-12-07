@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-06 05:00 Israel Time",
-  "ai_overview": "1 new update(s) today across: FW Updates.",
-  "generated_by": "fallback heuristics",
+  "last_updated": "2026-12-07 05:02 Israel Time",
+  "ai_overview": "",
+  "generated_by": "LM Studio",
   "posts": [
+    {
+      "id": "youtube:HBceFCI9_pM",
+      "source": "youtube",
+      "title": "Run Windows 11 on a Jailbroken PS5 (13.60 or lower)",
+      "link": "https://www.youtube.com/watch?v=HBceFCI9_pM",
+      "author": "MODDED WARFARE",
+      "timestamp": "2026-12-06T10:45:55+00:00",
+      "summary": "How's it going, guys? Welcome back to another PS5 jailbreak tutorial. So, we can now run a full Windows 11 installation on our PS 5, the full Windows desktop experience. This is not some kind of Linux build that's reskinned to look like Wi…",
+      "highlights": [],
+      "category": "Tools",
+      "score": null,
+      "thumbnail": "https://i.ytimg.com/vi/HBceFCI9_pM/hqdefault.jpg"
+    },
     {
       "id": "youtube:h8bgQZoN_E0",
       "source": "youtube",
@@ -54,19 +67,6 @@
       "category": "Tools",
       "score": null,
       "thumbnail": "https://i.ytimg.com/vi/lzJ7uuA9lko/hqdefault.jpg"
-    },
-    {
-      "id": "youtube:NVY4Y9bBnb4",
-      "source": "youtube",
-      "title": "GTA-VI Mod Menus are Here! (Overview & Setup)",
-      "link": "https://www.youtube.com/watch?v=NVY4Y9bBnb4",
-      "author": "MODDED WARFARE",
-      "timestamp": "2026-11-29T22:25:29+00:00",
-      "summary": "Hey, how's it going, guys? Welcome back to another PS5 jailbreak tutorial. So, the fun continues with GTA 6. We've had 60 FPS patches and a first-person mod, and many other useful patches. But now we…",
-      "highlights": [],
-      "category": "Tools",
-      "score": null,
-      "thumbnail": "https://i.ytimg.com/vi/NVY4Y9bBnb4/hqdefault.jpg"
     }
   ]
 }
