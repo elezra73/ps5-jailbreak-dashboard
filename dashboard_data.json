@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-07 05:02 Israel Time",
+  "last_updated": "2026-12-08 05:02 Israel Time",
   "ai_overview": "",
   "generated_by": "LM Studio",
   "posts": [
+    {
+      "id": "youtube:7KJmYnyyxYI",
+      "source": "youtube",
+      "title": "PS5 WebKit & YouTube Jailbreak now work Completely Offline (13.60 or lower)",
+      "link": "https://www.youtube.com/watch?v=7KJmYnyyxYI",
+      "author": "MODDED WARFARE",
+      "timestamp": "2026-12-08T02:46:53+00:00",
+      "summary": "How's it going, guys? Welcome back to another PS5 jailbreak video. So we finally have full offline support for the PS 5 jailbreak with the relapse exploit all the way up to firmware 13.60 so no longer requiring you to use unconventional me…",
+      "highlights": [],
+      "category": "Tools",
+      "score": null,
+      "thumbnail": "https://i.ytimg.com/vi/7KJmYnyyxYI/hqdefault.jpg"
+    },
     {
       "id": "youtube:HBceFCI9_pM",
       "source": "youtube",
@@ -54,19 +67,6 @@
       "category": "Tools",
       "score": null,
       "thumbnail": "https://i.ytimg.com/vi/C44NwLUP31o/hqdefault.jpg"
-    },
-    {
-      "id": "youtube:lzJ7uuA9lko",
-      "source": "youtube",
-      "title": "PS5 Jailbreak News: 14.23 Jailbreak Update, Kstuff-NG Released, GTA-VI Frame Gen Released & More!",
-      "link": "https://www.youtube.com/watch?v=lzJ7uuA9lko",
-      "author": "MODDED WARFARE",
-      "timestamp": "2026-11-30T19:42:34+00:00",
-      "summary": "Yeah, how is it going, guys? Welcome back to another PS 5 jailbreak news update. Lots of updates to get into here in this video. It seems we have more developers who are now confirming a 14.23 jailbr…",
-      "highlights": [],
-      "category": "Tools",
-      "score": null,
-      "thumbnail": "https://i.ytimg.com/vi/lzJ7uuA9lko/hqdefault.jpg"
     }
   ]
 }
